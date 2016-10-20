@@ -7,8 +7,7 @@
 |Create User|Profile| 
 |Update User|Preferences|
 |Delete User|Message|
-|See Messages from Other Users||
-|Send Messages to Matching Users||
+
 
 ### Class name: Profile
 
