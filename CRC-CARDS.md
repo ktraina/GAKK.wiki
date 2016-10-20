@@ -4,37 +4,23 @@
 
 |Responsibilities | Collaborators| 
 |----------|-------------|
-|Create User|Profile| 
-|Update User|Preferences|
-|Delete User|Message|
+|Knows Profile|Profile| 
+|Knows Preferences|Preferences|
+
 
 
 ### Class name: Profile
 
 |Responsibilities | Collaborators| 
 |----------|-------------|
-|Create Profile|User|
-|Update Profile|Address|
-|Delete Profile|Preferences|
-|Knows User||
+|Knows User|User|
+
 
 ### Class name: Preferences
 
 |Responsibilities | Collaborators| 
 |----------|-------------|
-|Create Preferences|User|
-|Update Preferences|Profile|
-|Delete Preferences||
-|Knows User|
-
-### Class name: Message
-
-|Responsibilities | Collaborators| 
-|----------|-------------|
-|Create Message|User|
-|Send Message|Profile|
-|Delete Message||
-|Reply to Message|
+|Knows User|User|
 
 
 
