@@ -27,16 +27,18 @@ CRC Cards for iteration 2
 ### Class name: Messages
 |Responsibilities | Collaborators| 
 |----------|-------------|
-|Knows User|User|
+|Knows User|Users|
 |Send and Receive Message| |
 |Notify User| |
+|Manage Address Book| |
 
 ### Class name: Matcher
 |Responsibilities | Collaborators| 
 |----------|-------------|
-|Find Matches|User|
-| |Preferences|
-| |Profile|
+|Knows Users|Users|
+|Knows Preferences|Preferences|
+|Knows Profiles|Profiles|
+|Find Matches||
 
 
 
