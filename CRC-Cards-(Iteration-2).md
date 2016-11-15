@@ -28,7 +28,8 @@ CRC Cards for iteration 2
 |Responsibilities | Collaborators| 
 |----------|-------------|
 |Knows User|Users|
-|Send and Receive Message| |
+|Send Message| |
+|Receive Message| |
 |Notify User| |
 |Manage Address Book| |
 
