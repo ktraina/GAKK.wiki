@@ -8,6 +8,7 @@ CRC Cards for iteration 2
 |----------|-------------|
 |Knows Profile|Profile| 
 |Knows Preferences|Preferences|
+|Knows Messages | Messages|
 
 
 
