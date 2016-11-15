@@ -32,7 +32,6 @@ CRC Cards for iteration 2
 |Send Message| |
 |Receive Message| |
 |Notify User| |
-|Manage Address Book| |
 
 ### Class name: Matcher
 |Responsibilities | Collaborators| 
