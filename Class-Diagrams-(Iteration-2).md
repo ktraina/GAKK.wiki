@@ -9,22 +9,22 @@
 
 | PREFERENCE |
 | ---------- |
-| Smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> looking_for_residence: Boolean<br> Street: String <br> City: String <br>  State: String <br> Postal_code: Integer|
+| Smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Looking for residence: boolean<br> Street: string <br> City: string <br>  State: string <br> Postal_code: integer|
 | Validate all fields |
 
 # Class diagram : Profile
 
 |PROFILE
 |-------|
-| user_name : users.user_name <br> is_a_smoker : Boolean <br> cleanliness_level : Integer <br> gender : String <br> pet_friendly : Boolean <br> outgoingness_level : Integer <br> quietness_level : Integer <br> Has_residence_already: Boolean <br> Street: String <br> City: String <br>  State: String <br> Postal_code: Integer <br> Longitude: float <br> Latitude: float |
+| User name : Users.username <br> Is a smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet Friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Has residence already: boolean <br> Street: string <br> City: string <br>  State: string <br> Postal code: integer <br> Longitude: float <br> Latitude: float |
 |Validate all fields
 
 # Class diagram: Messages
 |MESSAGES
 |-------|
-|sender : users.user_name <br> receiver : users.user_name <br> subject : string <br> message_content : string <br> read : Boolean | Validate all fields <br> Send message <br> Receive message <br> Notify user |
+|Sender : Users.username <br> receiver : Users.username <br> Subject : string <br> Message content : string <br> Read : boolean | Validate all fields <br> Send message <br> Receive message <br> Notify user |
 
 # Class diagram: Matching
 |MATCHING
 |-------|
-|matcher : users.user_name <br> matchee : users.user_name <br> matching_metric : float <br> matching weights : float <br>  | Generate matches |
+|Matcher : Users.username <br> Matchee : Users.username <br> Matching metric : float <br> Matching weights : float <br>  | Generate matches |
