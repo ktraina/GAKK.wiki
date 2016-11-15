@@ -22,9 +22,11 @@
 # Class diagram: Messages
 |MESSAGES
 |-------|
-|Sender : Users.username <br> receiver : Users.username <br> Subject : string <br> Message content : string <br> Read : boolean | Validate all fields <br> Send message <br> Receive message <br> Notify user |
+|Sender : Users.username <br> receiver : Users.username <br> Subject : string <br> Message content : string <br> Read : boolean | 
+| Validate all fields <br> Send message <br> Receive message <br> Notify user |
 
 # Class diagram: Matching
 |MATCHING
 |-------|
-|Matcher : Users.username <br> Matchee : Users.username <br> Matching metric : float <br> Matching weights : float <br>  | Generate matches |
+|Matcher : Users.username <br> Matchee : Users.username <br> Matching metric : float <br> Matching weights : float <br>  |
+| Generate matches |
