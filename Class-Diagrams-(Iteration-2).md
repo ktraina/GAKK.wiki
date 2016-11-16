@@ -3,7 +3,7 @@
 |User
 |-------|
 |Email : string <br> Password : string <br> Profile : Profile <br> Preference : Preference <br> Messages : Messages <br> Username: string |
-|Log in <br>  Log out <br> Validate email address <br> Validate password <br> Delete user <br> |
+|Log in <br>  Log out <br> Validate email address <br> Validate password <br> Delete user <br> Send message <br> Receive message |
 
 # Class diagram : Preference
 
@@ -23,7 +23,7 @@
 |MESSAGES
 |-------|
 |Sender : Users.username <br> receiver : Users.username <br> Subject : string <br> Message content : string <br> Read : boolean | 
-| Validate all fields <br> Send message <br> Receive message <br> Notify user |
+| Validate all fields <br> Notify user |
 
 # Class diagram: Matching
 |MATCHING
