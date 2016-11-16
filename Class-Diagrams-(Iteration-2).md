@@ -22,7 +22,7 @@
 # Class diagram: Messages
 |MESSAGES
 |-------|
-|Sender : Users.username <br> receiver : Users.username <br> Subject : string <br> Message content : string <br> Read : boolean | 
+|Sender : Users.username <br> receiver : Users.username <br> Message content : string <br> Read : boolean | 
 | Validate all fields <br> Notify user |
 
 # Class diagram: Matching
