@@ -16,17 +16,17 @@
 
 |PROFILE
 |-------|
-| User name : Users.username <br> Is a smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet Friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Has residence already: boolean <br> Street: string <br> City: string <br>  State: string <br> Postal code: string <br> Longitude: float <br> Latitude: float |
+| User name : string <br> Is a smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet Friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Has residence already: boolean <br> Street: string <br> City: string <br>  State: string <br> Postal code: string <br> Longitude: float <br> Latitude: float |
 |Validate all fields
 
 # Class diagram: Messages
 |MESSAGES
 |-------|
-|Sender : Users.username <br> receiver : Users.username <br> Message content : string <br> Read : boolean | 
+|Sender : string <br> receiver : string <br> Message content : string <br> Read : boolean | 
 | Validate all fields <br> Notify user |
 
 # Class diagram: Matching
 |MATCHING
 |-------|
-|Matcher : Users.username <br> Matchee : Users.username <br> Matching metric : float <br> Matching weights : float <br>  |
+|Matcher : string <br> Matchee : string <br> Matching metric : float <br> Matching weights : float <br>  |
 | Generate matches |
