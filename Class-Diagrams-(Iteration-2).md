@@ -9,14 +9,14 @@
 
 | PREFERENCE |
 | ---------- |
-| Smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Looking for residence: boolean<br> Street: string <br> City: string <br>  State: string <br> Postal_code: integer|
+| Smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Looking for residence: boolean<br> Street: string <br> City: string <br>  State: string <br> Postal_code: string <br> Longitude: float <br> Latitude: float |
 | Validate all fields |
 
 # Class diagram : Profile
 
 |PROFILE
 |-------|
-| User name : Users.username <br> Is a smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet Friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Has residence already: boolean <br> Street: string <br> City: string <br>  State: string <br> Postal code: integer <br> Longitude: float <br> Latitude: float |
+| User name : Users.username <br> Is a smoker : boolean <br> Cleanliness level : integer <br> Gender : string <br> Pet Friendly : boolean <br> Outgoingness level : integer <br> Quietness level : integer <br> Has residence already: boolean <br> Street: string <br> City: string <br>  State: string <br> Postal code: string <br> Longitude: float <br> Latitude: float |
 |Validate all fields
 
 # Class diagram: Messages
