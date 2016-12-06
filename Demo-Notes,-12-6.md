@@ -1,0 +1,3 @@
+We were able to demo all of our app, including the features added in the second iteration. Kavya said we are pretty much ready for the final demo. 
+
+One issue we discussed was inconsistent results we were getting from our testing tool. We believe the tools we are using (ex. geckodriver) have some issues, because some of the tests will occasionally fail (when the feature it's testing does in fact work).
