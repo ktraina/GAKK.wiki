@@ -1,0 +1,127 @@
+Uh-oh, some tests failed.
+Author	akila
+Triggered by	ktraina
+Build	ktraina/GAKK #8
+Branch	master
+Commits	
+deleted one line in the README file 73a15ef
+Merge branch 'master' of github.com:ktraina/GAKK 7ecd6c4
+Ran 0 tests, 0 failed.
+Failing command: rake cucumber 
+Exit code: 1 
+Output:
+                           # features/step_definitions/profile_steps.rb:23
+    Then I should select my gender: Female                                                                                   # features/step_definitions/profile_steps.rb:31
+    Then I should select my smoking status: No                                                                               # features/step_definitions/profile_steps.rb:36
+    Then I should select my pet status: No                                                                                   # features/step_definitions/profile_steps.rb:41
+    Then I should select my cleanliness: Neat. Freak.                                                                        # features/step_definitions/profile_steps.rb:46
+    Then I should select my outgoingness: Not even at the party                                                              # features/step_definitions/profile_steps.rb:51
+    Then I should select my quietnessness: You probably won't know I'm home                                                  # features/step_definitions/profile_steps.rb:56
+    Then I should select my residence status: Yes                                                                            # features/step_definitions/profile_steps.rb:61
+    Then I should fill out my street: 100 Broadway                                                                           # features/step_definitions/profile_steps.rb:80
+    Then I should fill out my city: New York                                                                                 # features/step_definitions/profile_steps.rb:85
+    Then I should select my state: NY                                                                                        # features/step_definitions/profile_steps.rb:90
+      Element is not visible (Selenium::WebDriver::Error::ElementNotVisibleError)
+      ./features/step_definitions/profile_steps.rb:91:in `/^I should select my state: (.*)$/'
+      ./features/support/env.rb:52:in `block in <top (required)>'
+      features/profile.feature:374:in `Then I should select my state: NY'
+    Then I shoudl fill out my postal code: 10027                                                                             # features/step_definitions/profile_steps.rb:95
+    Then I should submit Create Profile                                                                                      # features/step_definitions/profile_steps.rb:71
+    Then I should see profile created.                                                                                       # features/step_definitions/profile_steps.rb:75
+    Then I click on Edit User Profile link                                                                                   # features/step_definitions/profile_steps.rb:127
+    Then I should see the edit profile form                                                                                  # features/step_definitions/profile_steps.rb:18
+    Then I should select my residence status: No                                                                             # features/step_definitions/profile_steps.rb:61
+    Then I should submit Update Profile                                                                                      # features/step_definitions/profile_steps.rb:132
+    Then I should see profile updated                                                                                        # features/step_definitions/profile_steps.rb:136
+    Then I click on Edit User Profile link                                                                                   # features/step_definitions/profile_steps.rb:127
+    Then I should see the edit profile form                                                                                  # features/step_definitions/profile_steps.rb:18
+    Then I should select my residence status: Yes                                                                            # features/step_definitions/profile_steps.rb:61
+    Then I should fill out my street: 100 Broadway                                                                           # features/step_definitions/profile_steps.rb:80
+    Then I should fill out my city: New York                                                                                 # features/step_definitions/profile_steps.rb:85
+    Then I should select my state: NY                                                                                        # features/step_definitions/profile_steps.rb:90
+    Then I should submit Update Profile                                                                                      # features/step_definitions/profile_steps.rb:132
+    Then I should get an error saying the postal code can't be blank                                                         # features/step_definitions/profile_steps.rb:148
+
+/home/ubuntu/GAKK/roomie/features/step_definitions/authentication_steps.rb:4: warning: class variable access from toplevel
+  Scenario: When a user creates a valid profile the longitude and latitute fields should be autofilled # features/profile.feature:392
+    Given I am an existing user                                                                        # features/step_definitions/authentication_steps.rb:3
+    When I go to the homepage                                                                          # features/step_definitions/authentication_steps.rb:7
+    Then I should see a login button                                                                   # features/step_definitions/authentication_steps.rb:31
+    Then I should click on the login button                                                            # features/step_definitions/authentication_steps.rb:35
+    Then I should visit the login page                                                                 # features/step_definitions/authentication_steps.rb:39
+    Then I should fill in email with my existing email                                                 # features/step_definitions/authentication_steps.rb:63
+    Then I should fill in my password with my existing password                                        # features/step_definitions/authentication_steps.rb:68
+    Then I should click the sign in button                                                             # features/step_definitions/authentication_steps.rb:52
+    Then I should see Signed in successfully.                                                          # features/step_definitions/authentication_steps.rb:56
+    Then I should see the create user profile button                                                   # features/step_definitions/profile_steps.rb:1
+    Then I click on Create User Profile link                                                           # features/step_definitions/profile_steps.rb:10
+    Then I should see the profile form                                                                 # features/step_definitions/profile_steps.rb:14
+    Then I should fill in my username: test-name                                                       # features/step_definitions/profile_steps.rb:23
+    Then I should select my gender: Female                                                             # features/step_definitions/profile_steps.rb:31
+    Then I should select my smoking status: No                                                         # features/step_definitions/profile_steps.rb:36
+    Then I should select my pet status: No                                                             # features/step_definitions/profile_steps.rb:41
+    Then I should select my cleanliness: Neat. Freak.                                                  # features/step_definitions/profile_steps.rb:46
+    Then I should select my outgoingness: Not even at the party                                        # features/step_definitions/profile_steps.rb:51
+    Then I should select my quietnessness: You probably won't know I'm home                            # features/step_definitions/profile_steps.rb:56
+    Then I should select my residence status: Yes                                                      # features/step_definitions/profile_steps.rb:61
+    Then I should fill out my street: 100 Broadway                                                     # features/step_definitions/profile_steps.rb:80
+    Then I should fill out my city: New York                                                           # features/step_definitions/profile_steps.rb:85
+    Then I should select my state: NY                                                                  # features/step_definitions/profile_steps.rb:90
+    Then I shoudl fill out my postal code: 10027                                                       # features/step_definitions/profile_steps.rb:95
+    Then I should submit Create Profile                                                                # features/step_definitions/profile_steps.rb:71
+/home/ubuntu/GAKK/roomie/features/step_definitions/profile_steps.rb:153: warning: class variable access from toplevel
+/home/ubuntu/GAKK/roomie/features/step_definitions/profile_steps.rb:154: warning: class variable access from toplevel
+    Then I longitute and latitude should not be blank                                                  # features/step_definitions/profile_steps.rb:152
+
+Failing Scenarios:
+cucumber features/authentication.feature:111 # Scenario: An existing user should be able to cancel their account.
+cucumber features/profile.feature:351 # Scenario: A user who updates their profile to no longer have an address and saves it should have their old address deleted
+
+44 scenarios (2 failed, 42 passed)
+942 steps (2 failed, 17 skipped, 923 passed)
+1m9.286s
+Coverage report generated for Cucumber Features to /home/ubuntu/GAKK/roomie/coverage. 794 / 836 LOC (94.98%) covered.
+
+cd "roomie"
+rake cucumber
+ returned exit code 1
+Failing command: rails_best_practices 
+Exit code: 6 
+Output:
+Source Code: |=================================================================|
+/home/ubuntu/GAKK/roomie/db/schema.rb:94 - always add db index (pictures => [profile_id])
+/home/ubuntu/GAKK/roomie/app/controllers/profiles_controller.rb:35 - move model logic into model (@profile use_count > 4)
+/home/ubuntu/GAKK/roomie/app/controllers/profiles_controller.rb:63 - move model logic into model (@profile use_count > 4)
+/home/ubuntu/GAKK/roomie/app/controllers/matches_controller.rb:48 - remove unused methods (MatchesController#match_params)
+/home/ubuntu/GAKK/roomie/config/routes.rb:39 - restrict auto-generated routes conversations (only: [:show, :new, :create])
+/home/ubuntu/GAKK/roomie/app/views/conversations/show.html.erb:26 - simplify render in views
+
+Please go to http://rails-bestpractices.com to see more useful Rails Best Practices.
+
+Found 6 warnings.
+
+cd "roomie"
+rails_best_practices
+ returned exit code 6
+The rest of your commands were successful:
+Starting the build
+Start container
+Enable SSH
+Restore source cache
+Checkout using deploy key: de:e7:fa:b6:fd:8b:d9:61:13:7b:be:b3:2b:c1:21:7c
+Configure the build
+Exporting env vars from circle.yml
+Restore cache
+bundle check || bundle install
+Save cache
+wget -O geckodriver.tar.gz https://github.com/mozilla/geckodriver/releases/download/v0.10.0/geckodriver-v0.10.0-linux64.tar.gz
+gunzip -c geckodriver.tar.gz | tar xopf -
+chmod +x geckodriver
+sudo mv geckodriver /home/ubuntu/bin
+Collect test metadata
+Collect artifacts
+Disable SSH
+You're receiving this email because you follow ktraina/GAKK on CircleCI. 
+Unsubscribe by unfollowing ktraina/GAKK or changing your email notification settings.
+CircleCI - 201 Spear Street - 12th Floor - San Francisco, CA, 94105 
+circleci.com - +1-800-585-7075 - @circleci
